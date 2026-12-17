@@ -147,3 +147,7 @@ For MCP hosts that require a `stdio` transport process, point your client to `bi
 ## License
 
 MIT © [ChinaMedVisit](https://chinamedvisit.com)
+
+## Open Reference Index
+
+- Static Flagship Hospital Reference Index: https://chinamedvisit.github.io/
