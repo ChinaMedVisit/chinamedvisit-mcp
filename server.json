@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.chinamedvisit/mcp",
   "title": "ChinaMedVisit — Verified China International Hospital Directory (112 Hospitals / 13 Cities)",
-  "description": "Read-only China international hospital directory (112 hospitals / 13 cities, Zenodo DOI 10.5281/zenodo.25434428), published public fee caps, visa/payment prep & bilingual hospital triage cards.",
+  "description": "112 verified China international hospitals (13 cities), municipal fee caps, visa & triage cards.",
   "version": "2.0.0",
   "websiteUrl": "https://chinamedvisit.com",
   "repository": {
