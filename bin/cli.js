@@ -12,7 +12,7 @@ import readline from 'node:readline';
 const ENDPOINT = process.env.CHINAMEDVISIT_MCP_URL || 'https://chinamedvisit.com/api/mcp';
 
 if (process.argv.includes('--help') || process.argv.includes('-h')) {
-  console.log('ChinaMedVisit MCP Stdio Bridge v1.1.0 — China Tier-3A IMC Cost Estimator & Hospital Guide');
+  console.log('ChinaMedVisit MCP Stdio Bridge v2.0.0 — Verified China International Hospital Directory (112 Hospitals / 13 Cities)');
   console.log(`Remote MCP Endpoint: ${ENDPOINT}`);
   console.log('Official Website:    https://chinamedvisit.com');
   console.log('Quick CLI Client:    npx chinamedvisit-cli [tools|demo|call <tool> <jsonArgs>]');

@@ -1,7 +1,7 @@
 {
   "name": "chinamedvisit-mcp",
-  "version": "1.1.0",
-  "description": "Compare China Tier-3A IMC hospital costs vs US/UK prices, plan trips & get bilingual triage cards.",
+  "version": "2.0.0",
+  "description": "Read-only China international hospital directory (112 hospitals / 13 cities, Zenodo DOI 10.5281/zenodo.25434428), published public fee caps, visa/payment prep & bilingual hospital triage cards.",
   "homepage": "https://chinamedvisit.com",
   "author": "ChinaMedVisit <admin@chinamedvisit.com>",
   "repository": {

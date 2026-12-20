@@ -1,33 +1,43 @@
 ---
 name: chinamedvisit
-description: "China Tier-3A hospital international medical center directory, out-of-pocket medical cost estimator (RMB/USD/GBP), visit itinerary planner, and English-Chinese hospital triage phrasebook via ChinaMedVisit."
+description: "Verified China international hospital directory (112 hospitals across 13 cities, Zenodo DOI 10.5281/zenodo.25434428), published public-wing radiology fee caps, tentative diagnostic visit logistics planner, visa/payment boundaries, and bilingual hospital communication cards via ChinaMedVisit's zero-auth read-only MCP endpoint."
 homepage: https://chinamedvisit.com
-version: 1.0.0
+version: 2.0.0
 license: MIT
-compatibility: "Works with Claude Code, Cursor, Windsurf, Cline, OpenClaw, and any MCP client supporting Streamable HTTP."
+compatibility: "Works with Claude Code, Codex, Cursor, Windsurf, Cline, Google Antigravity, OpenClaw, and any MCP client supporting Streamable HTTP."
 metadata:
   homepage: "https://chinamedvisit.com"
   mcp_endpoint: "https://chinamedvisit.com/api/mcp"
-  version: "1.0.0"
+  dataset_doi: "10.5281/zenodo.25434428"
+  concept_doi: "10.5281/zenodo.24488827"
+  version: "2.0.0"
 ---
 
-# ChinaMedVisit — China Tier-3A Hospital Guide & Medical Cost Estimator
+# ChinaMedVisit — Verified China International Hospital Directory & Cost Reference (v2.0.0)
 
-Connects AI coding assistants and travel planners to [**ChinaMedVisit**](https://chinamedvisit.com) via its stateless `streamable-http` Model Context Protocol endpoint (`https://chinamedvisit.com/api/mcp`).
+Connects AI coding assistants, travel planners, and research agents to **[ChinaMedVisit](https://chinamedvisit.com)** via its stateless, zero-auth `streamable-http` Model Context Protocol endpoint (`https://chinamedvisit.com/api/mcp`), backed by the open CC-BY-4.0 dataset (**112 verified hospitals across 13 cities**, Zenodo DOI [`10.5281/zenodo.25434428`](https://doi.org/10.5281/zenodo.25434428)).
 
-## Available MCP Tools
+## Available Read-Only MCP Tools
 
-- **`estimate_china_medical_cost`**: Compare out-of-pocket costs in Chinese RMB and USD between China Tier-3A International Medical Centers (IMC), Private Clinics, US averages, and UK private rates across PET-CT, 3T MRI, endoscopy, and surgical care.
-- **`lookup_tier3a_international_hospital`**: Look up verified Tier-3A (三甲) public hospital International Medical Centers (IMC) in Beijing, Shanghai, Guangzhou, Shenzhen, and Chengdu with official addresses, phones, registration portals, and card acceptance.
-- **`get_medical_tourism_itinerary_plan`**: Generate a day-by-day China Tier-3A hospital diagnostic schedule (fasting bloodwork, 3T MRI/PET-CT same-day imaging turnaround, and chief physician MDT review) with mandatory medical dossier requirements.
-- **`get_bilingual_hospital_phrasebook`**: Retrieve essential English-Chinese-Pinyin hospital communication phrases for registration desks, symptom description, drug allergy alerts, radiology consent, and pharmacy pickups.
-- **`check_china_medical_visa_and_payment_prep`**: Verify payment methods accepted by Chinese public Tier-3A IMC desks (Visa, Mastercard, Alipay/WeChat Pay foreign card binding, CNY cash) and passport registration rules for 240h TWOV vs medical visas.
-- **`compare_tier3a_imc_vs_private_hospital`**: Compare China national academic public Tier-3A International Medical Centers (PUMCH, Huashan, Ruijin) against private international clinics across academic subspecialty depth, cost, wait time, and English support.
+- **`lookup_tier3a_international_hospital`**: Search all **112 verified hospitals across 13 Mainland Chinese cities** (`Beijing`, `Shanghai`, `Guangzhou`, `Shenzhen`, `Chengdu`, `Hangzhou`, `Wuhan`, `Xi'an`, `Haikou`, `Suzhou`, `Zhuhai`, `Foshan`, `Shantou`) by `city`, optional `specialtyFocus`, and optional `facilityTrack` (`all`, `public_tier3a_imc`, `foreign_private`, `specialized_or_other`).
+- **`estimate_china_medical_cost`**: Look up published municipal public general-wing fee caps (including Shanghai Hu-Yibao-Jiacai-Fa [2025] No. 11 plain MRI ¥430 cap, PET-CT all-in cap ¥5,500/¥6,500, optional +¥5 compliant cloud imaging excluding nuclear medicine, and ¥20/sheet film) alongside single-hospital benchmarks and written-quote boundaries for public IMCs and inpatient procedures.
+- **`compare_tier3a_imc_vs_private_hospital`**: Compare China's three distinct care tracks across all 112 verified facilities (96 Public Tier-3A IMCs, 8 NHC-licensed foreign/JV private hospitals, and 8 specialized/university/domestic private centers including SPHIC, PKUIH, and Boao Lecheng).
+- **`check_china_medical_visa_and_payment_prep`**: Verify hospital payment setup (IMC foreign-card POS, Alipay/WeChat Pay binding, cash, insurance GOP) and entry visa boundaries distinguishing Mainland 30-day/240h visa-free notices (which do not explicitly list medical care), Hainan's 61-country regional medical visa-free policy (Hainan Province only), and consular S2/S1 medical visas.
+- **`get_medical_tourism_itinerary_plan`**: Generate a tentative, non-binding diagnostic visit logistics sequence and mandatory dossier checklist (no guaranteed turnaround times).
+- **`get_bilingual_hospital_phrasebook`**: Retrieve English–Chinese–Pinyin hospital communication cards for registration, allergy alerts, radiology/raw DICOM CD requests, symptoms, and pharmacy instructions.
 
-## Official Web Workbenches & Reference
+## Core Compliance Boundaries
 
-- [**China Medical Cost Estimator (PET-CT, MRI, MDT)**](https://chinamedvisit.com/cost-calculator)
-- [**Verified China Tier-3A IMC Hospital Directory**](https://chinamedvisit.com/hospitals)
-- [**China Outpatient Visit Itinerary Planner**](https://chinamedvisit.com/planner)
-- [**Patient Survival Kit & Bilingual Hospital Guide**](https://chinamedvisit.com/guide)
-- [**Machine-Readable Corpus**](https://chinamedvisit.com/llms.txt)
+- **Non-clinical directory only** — provides informational navigation, not medical advice.
+- **No guaranteed slots, turnaround, or visa approval** — hospital confirmation and consular decisions are always independent.
+- **No fabricated inpatient surgery packages** — inpatient surgery and public IMC tariffs require an individualized written hospital quote.
+
+## Official Reference Links
+
+- [**112-Hospital Verified Directory**](https://chinamedvisit.com/hospitals)
+- [**Shanghai 24 Official International Hospitals Guide (2026)**](https://chinamedvisit.com/guide/shanghai-official-international-hospitals-2026)
+- [**China Medical Visa & Hospital Invitation Letter Guide**](https://chinamedvisit.com/guide/china-medical-visa-hospital-invitation-letter)
+- [**Remote Second Opinion Cost Guide**](https://chinamedvisit.com/guide/china-remote-second-opinion-cost)
+- [**Interactive Medical Cost Estimator**](https://chinamedvisit.com/cost-calculator)
+- [**Zenodo v2026.12.0 Open Dataset (`10.5281/zenodo.25434428`)**](https://zenodo.org/records/25434428)
+- [**Machine-Readable Corpus (`llms.txt`)**](https://chinamedvisit.com/llms.txt)
